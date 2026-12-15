@@ -1,0 +1,8 @@
+[Defines]
+  DEC_SPECIFICATION              = 0x0001001A
+  PACKAGE_NAME                   = InfinixGT20ProPkg
+  PACKAGE_GUID                   = 8A1B2C3D-4E5F-6789-ABCD-EF0123456789
+  PACKAGE_VERSION                = 0.1
+
+[Includes]
+  Include

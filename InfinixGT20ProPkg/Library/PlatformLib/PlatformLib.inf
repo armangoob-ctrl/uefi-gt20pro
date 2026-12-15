@@ -1,0 +1,31 @@
+[Defines]
+  INF_VERSION                    = 0x0001001A
+  BASE_NAME                      = InfinixGT20ProPlatformLib
+  FILE_GUID                      = 11223344-5566-7788-99AA-BBCCDDEEFF00
+  MODULE_TYPE                    = BASE
+  VERSION_STRING                 = 1.0
+  LIBRARY_CLASS                  = ArmPlatformLib
+
+[Sources]
+  PlatformLib.c
+  PlatformLibMem.c
+  AArch64/Helper.S
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  ArmPkg/ArmPkg.dec
+  ArmPlatformPkg/ArmPlatformPkg.dec
+  InfinixGT20ProPkg/InfinixGT20Pro.dec
+
+[LibraryClasses]
+  ArmLib
+  IoLib
+  MemoryAllocationLib
+
+[FixedPcd]
+  gArmTokenSpaceGuid.PcdSystemMemoryBase
+  gArmTokenSpaceGuid.PcdSystemMemorySize
+
+[Ppis]
+  gArmMpCoreInfoPpiGuid

@@ -1,0 +1,36 @@
+[Defines]
+  INF_VERSION                    = 0x0001001A
+  BASE_NAME                      = SimpleFbDxe
+  FILE_GUID                      = 99887766-5544-3322-1100-AABBCCDDEEFF
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = SimpleFbDxeInitialize
+
+[Sources]
+  SimpleFbDxe.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  EmbeddedPkg/EmbeddedPkg.dec
+
+[LibraryClasses]
+  UefiDriverEntryPoint
+  UefiBootServicesTableLib
+  DxeServicesTableLib
+  BaseMemoryLib
+  MemoryAllocationLib
+  IoLib
+  CacheMaintenanceLib
+  HobLib
+  FdtLib
+  DebugLib
+
+[Guids]
+  gFdtHobGuid
+
+[Protocols]
+  gEfiGraphicsOutputProtocolGuid
+
+[Depex]
+  TRUE
